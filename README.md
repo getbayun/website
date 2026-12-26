@@ -1,0 +1,17 @@
+# getbayun.com
+
+The website of [Bayun](https://github.com/getbayun/bayun), a self-hosted library server for comics, ebooks and audiobooks. For now it is a single placeholder page.
+
+## Preview
+
+Open `index.html` in a browser. There is no build step.
+
+## Rules
+
+- Plain semantic HTML that works without JavaScript.
+- No analytics, cookies or requests to other servers.
+- WCAG 2.2 AA is a requirement ([ADR-0063](https://github.com/getbayun/adr/blob/main/decisions/0063-accessibility.md)).
+
+## License
+
+Not chosen yet. The name and logo have their own rules, see [LICENSING.md](https://github.com/getbayun/bayun/blob/main/LICENSING.md). The font in `assets/` is licensed under the [SIL OFL 1.1](assets/OFL-Sofia-Sans.txt).
