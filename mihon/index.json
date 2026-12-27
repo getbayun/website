@@ -1,0 +1,10 @@
+{
+  "name": "Bayun",
+  "badgeLabel": "BAYUN",
+  "signingKey": "b42476b372bbc24dbb0fb4e0bdd6aa83b222af9950668de1845554259d5f028a",
+  "contact": {
+    "website": "https://getbayun.com"
+  },
+  "iconUrl": "https://getbayun.com/assets/apple-touch-icon.png",
+  "extensionListUrl": "https://github.com/getbayun/mihon/releases/latest/download/extensions.json"
+}
