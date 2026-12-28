@@ -16,6 +16,10 @@ Open `index.html` in a browser. There is no build step.
 
 People add `https://getbayun.com/mihon/index.json` in Mihon to get [our extension](https://github.com/getbayun/mihon). Never move `mihon/index.json` and never change its `signingKey`, or their extensions stop updating ([ADR-0079](https://github.com/getbayun/adr/blob/main/decisions/0079-publishing-the-mihon-extension.md)). New releases don't touch it.
 
+## App
+
+The Bayun app reads `https://getbayun.com/app/index.json` to find its latest version. Never move `app/index.json`, or installed apps stop finding updates ([ADR-0088](https://github.com/getbayun/adr/blob/main/decisions/0088-app-releases-and-updates.md)). New releases don't touch it.
+
 ## License
 
 Not chosen yet. The name and logo have their own rules, see [LICENSING.md](https://github.com/getbayun/bayun/blob/main/LICENSING.md). The font in `assets/` is licensed under the [SIL OFL 1.1](assets/OFL-Sofia-Sans.txt).
