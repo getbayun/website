@@ -1,6 +1,6 @@
 # getbayun.com
 
-The website of [Bayun](https://github.com/getbayun/bayun), a self-hosted library server for comics, ebooks and audiobooks. For now it is a single placeholder page.
+The website of [Bayun](https://github.com/getbayun/bayun), a self-hosted library server for comics, ebooks and audiobooks. It has a home page, a page that adds [our extension to Mihon](https://getbayun.com/mihon/), and small files that Mihon and the app read.
 
 ## Preview
 
